@@ -42,7 +42,7 @@
       background-color: #121212;
     }
 
-    /* Responsive layout matching respo.svg */
+    /* Responsive layout matching mobile design */
     @media only screen and (max-width: 600px) {
       .email-container {
         width: 100% !important;
@@ -55,17 +55,17 @@
         box-sizing: border-box !important;
       }
       .orb-cell {
-        padding: 40px 24px 24px 24px !important;
+        padding: 36px 20px 24px 20px !important;
         text-align: center !important;
       }
       .orb-img {
-        width: 254px !important;
-        height: 254px !important;
+        width: 264px !important;
+        height: 264px !important;
         margin: 0 auto !important;
       }
       .content-cell {
-        padding: 8px 28px 48px 28px !important;
-        text-align: left !important;
+        padding: 8px 24px 48px 24px !important;
+        text-align: center !important;
       }
       .heading-text {
         font-size: 32px !important;
@@ -81,60 +81,59 @@
     Thank you for getting in touch with Koios Studios. We've successfully received your brief, and our team will be in touch with you soon.
   </div>
 
-  <!-- Full-width wrapper -->
-  <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="#121212" style="background-color: #121212; width: 100%;">
+  <!-- Full-width wrapper with starfield background (falls back to solid #121212 in Outlook) -->
+  <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="#121212" background="https://raw.githubusercontent.com/Panth1823/Email-Template/main/assets/koios-bg-stars.png" style="background-color: #121212; background-image: url('https://raw.githubusercontent.com/Panth1823/Email-Template/main/assets/koios-bg-stars.png'); background-size: cover; background-position: center center; background-repeat: no-repeat; width: 100%;">
     <tr>
-      <td align="center" valign="top" style="padding: 32px 16px;">
+      <td align="center" valign="middle" style="padding: 48px 16px;">
 
         <!--[if mso]>
-        <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="640" align="center" bgcolor="#121212">
+        <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="720" align="center" bgcolor="#121212">
         <tr>
         <td>
         <![endif]-->
 
         <!-- Main email container -->
-        <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" class="email-container" bgcolor="#121212" style="max-width: 640px; width: 100%; background-color: #121212;">
+        <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" class="email-container" style="max-width: 720px; width: 100%;">
           <tr>
-            <td valign="middle" style="padding: 24px 0;">
+            <td valign="middle" style="padding: 16px 0;">
 
               <!--[if mso]>
               <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
               <tr>
-              <td width="270" valign="middle">
+              <td width="310" valign="middle">
               <![endif]-->
 
               <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
                 <tr>
                   <!-- Left / Top Column: Glowing Orb + Logo -->
-                  <!-- NOTE: Before sending, replace "assets/koios-orb-badge.png" with your publicly hosted HTTPS image URL -->
-                  <td class="stack-column orb-cell" width="270" align="center" valign="middle" style="width: 270px; padding: 16px 20px 16px 12px;">
+                  <td class="stack-column orb-cell" width="310" align="center" valign="middle" style="width: 310px; padding: 12px 28px 12px 8px;">
                     <img
                       class="orb-img"
-                      src="assets/koios-orb-badge.png"
+                      src="https://raw.githubusercontent.com/Panth1823/Email-Template/main/assets/koios-orb-badge.png"
                       alt="KOIOS STUDIO"
-                      width="246"
-                      height="246"
-                      style="display: block; width: 246px; height: 246px; max-width: 100%; border: 0; outline: none; text-decoration: none;"
+                      width="280"
+                      height="280"
+                      style="display: block; width: 280px; height: 280px; max-width: 100%; border: 0; outline: none; text-decoration: none;"
                     />
                   </td>
 
                   <!--[if mso]>
                   </td>
-                  <td width="370" valign="middle">
+                  <td width="410" valign="middle">
                   <![endif]-->
 
                   <!-- Right / Bottom Column: Copy -->
-                  <td class="stack-column content-cell" valign="middle" style="padding: 16px 12px 16px 16px; text-align: left;">
-                    <h1 class="heading-text" style="margin: 0 0 6px 0; font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 36px; line-height: 42px; font-weight: 700; color: #FFEBB0; letter-spacing: -0.02em;">
-                      Brief <span style="color: #FFBF00;">Received!</span>
+                  <td class="stack-column content-cell" valign="middle" style="padding: 12px 8px 12px 24px; text-align: left;">
+                    <h1 class="heading-text" style="margin: 0 0 6px 0; font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 38px; line-height: 44px; font-weight: 700; color: #FFBF00; letter-spacing: -0.02em;">
+                      <span style="color: #FFBF00; background: linear-gradient(90deg, #FFBF00 0%, #FFEBB0 48%, #FFBF00 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Brief Received!</span>
                     </h1>
 
                     <!-- Replace with dynamic template variable if needed, e.g. {{date}} -->
-                    <p style="margin: 0 0 26px 0; font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; line-height: 18px; font-weight: 400; color: #929292;">
+                    <p style="margin: 0 0 32px 0; font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; line-height: 18px; font-weight: 400; color: #929292;">
                       Wed, 02 Dec 2026
                     </p>
 
-                    <p style="margin: 0 0 10px 0; font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 16px; line-height: 23px; font-weight: 700; color: #F5F5F5;">
+                    <p style="margin: 0 0 8px 0; font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 16px; line-height: 23px; font-weight: 700; color: #F5F5F5;">
                       Thank you for getting in touch with Koios Studios.
                     </p>
 
